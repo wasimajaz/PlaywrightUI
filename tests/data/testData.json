@@ -1,0 +1,14 @@
+{
+  "users": {
+    "standard_user": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    }
+  },
+  "checkout": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "zip": "12345",
+    "productTestId": "sauce-labs-backpack"
+  }
+}

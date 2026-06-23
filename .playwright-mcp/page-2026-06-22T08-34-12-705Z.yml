@@ -1,0 +1,48 @@
+- generic [ref=e237]:
+  - generic [ref=e238]:
+    - generic [ref=e239]:
+      - generic [ref=e240]:
+        - generic [ref=e241]:
+          - button "Open Menu" [ref=e242] [cursor=pointer]
+          - img "Open Menu" [ref=e243]
+        - generic [ref=e245]: Swag Labs
+        - generic [ref=e248]: "1"
+      - generic [ref=e250]: "Checkout: Overview"
+    - generic [ref=e252]:
+      - generic [ref=e253]:
+        - generic [ref=e254]: QTY
+        - generic [ref=e255]: Description
+        - generic [ref=e256]:
+          - generic [ref=e257]: "1"
+          - generic [ref=e258]:
+            - link "Sauce Labs Backpack" [ref=e259] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e260]: Sauce Labs Backpack
+            - generic [ref=e261]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+            - generic [ref=e263]: $29.99
+      - generic [ref=e264]:
+        - generic [ref=e265]: "Payment Information:"
+        - generic [ref=e266]: "SauceCard #31337"
+        - generic [ref=e267]: "Shipping Information:"
+        - generic [ref=e268]: Free Pony Express Delivery!
+        - generic [ref=e269]: Price Total
+        - generic [ref=e270]: "Item total: $29.99"
+        - generic [ref=e271]: "Tax: $2.40"
+        - generic [ref=e272]: "Total: $32.39"
+        - generic [ref=e273]:
+          - button "Go back Cancel" [ref=e274] [cursor=pointer]:
+            - img "Go back" [ref=e275]
+            - text: Cancel
+          - button "Finish" [ref=e276] [cursor=pointer]
+  - contentinfo [ref=e277]:
+    - list [ref=e278]:
+      - listitem [ref=e279]:
+        - link "Twitter" [ref=e280] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e281]:
+        - link "Facebook" [ref=e282] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e283]:
+        - link "LinkedIn" [ref=e284] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e285]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
